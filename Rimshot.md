@@ -1,6 +1,9 @@
-<img src="https://github.com/jsdbroughton/rimshot/blob/main/topics/addin/Rimshot.Shared/Images/logo.png?raw=true" alt="logo" width="200"/>
+# Rimshot
 
-## [R]ealtime [I]ssue [M]anagement with [S]peckle - HOT! 🔥
+<img src="https://user-images.githubusercontent.com/760691/173029738-0d8e4e7e-47f1-4bc4-a08c-16e72622dd65.png?raw=true" alt="logo" width="150"/>
+
+
+## Realtime Issue Management with Speckle ##
 
 [https://rimshot.app/](https://rimshot.app/issues/vWomnz77p44ZW4Hi350B)
 
@@ -17,7 +20,7 @@ Utilising two aspects that I admire of Speckle:
 1. Information Hub and low-friction data transfer.
 2. Bring people to the Model. Speckle is multiplayer.
 
-[<img src="https://img.youtube.com/vi/1lUDgHJP7H4/maxresdefault.jpg" alt="logo" width="300"/><br />Watch the submission video](https://www.youtube.com/watch?v=1lUDgHJP7H4)
+[<img src="https://img.youtube.com/vi/1lUDgHJP7H4/maxresdefault.jpg" alt="logo" width="300"/><br />Watch the submission video](https://youtu.be/5smZXGv7zXg)
 
 [The XYZ project stream used in the demo](https://speckle.xyz/streams/cb23d07ec2)
 
@@ -55,6 +58,14 @@ Utilising two aspects that I admire of Speckle:
 ## Components ##
 
 The hackathon submission consists of:
+
+### Geometry and Data Connector for Navisworks
+<img src="https://user-images.githubusercontent.com/760691/172045289-15c051ff-085b-4b4e-b30b-bc9ced03d516.png" width="300"/>
+* Full conversion of selected elements from Navis to Specklemesh
+<img src="https://user-images.githubusercontent.com/760691/172045409-1a9c56ee-9c0e-4285-a1ac-426c40ad3a27.png" width="300"/>
+* Full fidelity of Geometry @ real world coordinates
+<img src="https://user-images.githubusercontent.com/760691/172045370-adae8dd9-ed77-4b6c-8741-78054f8956d5.png" width="300"/>
+* Full Property stack with nested Geometric and Non-geometric elements reflecting the Navis selection tree
 
 ### An installed webview addin for Navisworks.
 <img src="https://user-images.githubusercontent.com/760691/168424755-e6e887e3-89f0-42aa-9f43-ee712722ace1.png" alt="logo" width="300"/>
