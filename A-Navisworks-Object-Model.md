@@ -1,6 +1,5 @@
-I'm hoping the great and the good of the Speckleverse can help out my full brain :brain: and I am seeking any thoughts around the various options for the Objects.Navis object model. 
+## Background
 
-**Background**
 All Navisworks models are an aggregation of n models which are represented as a hierarchical tree :deciduous_tree: `File > Level > Element > Component > Geometry` being the flattest, most basic example.
 
 Each of these nodes is a List of that type. Different sources will populate the Model data attached to any of these nodes and it will vary by file type (e.g. Revit) and which node it applies it to. In order to aggregate many formats of the source models, the hierarchy will be different by type, reflecting how best to maintain informational and geometrical data completeness in a logical inheritance. If you imagine Type/Instance data being present on parents and children of a nested family, this may make sense to you. What may not is that depending on element type this may be arbitrarily applied at the Category, Type OR geometry level.
@@ -13,7 +12,7 @@ When the source is aggregated models from different authors, file sources and fo
 
 ---
 
-**Solutions**
+## Solutions
 I have sketched out 4 possible Speckle object structures to represent the information in a given selection of these model elements in a commit. Each has Pros and Cons which I'm still thinking about. The first is what the Rimshot App finished the hackathon with. Stream attached.
 
 ***The Tree-Object model*** *(as currently implemented)*
