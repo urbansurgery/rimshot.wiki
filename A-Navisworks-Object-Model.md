@@ -6,6 +6,7 @@ All Navisworks models are an aggregation of n models which are represented as a 
 Each of these nodes is a List of that type. Different sources will populate the Model data attached to any of these nodes and it will vary by file type (e.g. Revit) and which node it applies it to. In order to aggregate many formats of the source models, the hierarchy will be different by type, reflecting how best to maintain informational and geometrical data completeness in a logical inheritance. If you imagine Type/Instance data being present on parents and children of a nested family, this may make sense to you. What may not is that depending on element type this may be arbitrarily applied at the Category, Type OR geometry level.
 
 A closer look at a real-world example shows that the geometry of the model may be at inconsistent depths depending on the source. *the :ice_cube:s indicate a geometry node.*
+
 ![image](https://user-images.githubusercontent.com/760691/173408675-46f3eeb1-7cb1-4592-b48f-7ac327bf0cf9.png)
 
 When the source is aggregated models from different authors, file sources and formats the resultant tree is, while logically consistent, difficult to manage as a data structure.
